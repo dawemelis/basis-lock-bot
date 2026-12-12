@@ -2278,3 +2278,5 @@ HOLD: zisk uzamcen pri vstupu, drzime
 Ucet: 10,266.66 USD (nasazeno 5,130, rezerva 5,137) | spot 46,746 | T-bill 4.30 %
 HOLD: zisk uzamcen pri vstupu, drzime
 Ucet: 10,267.10 USD (nasazeno 5,130, rezerva 5,138) | spot 46,515 | T-bill 4.30 %
+HOLD: zisk uzamcen pri vstupu, drzime
+Ucet: 10,267.46 USD (nasazeno 5,130, rezerva 5,138) | spot 47,723 | T-bill 4.30 %
