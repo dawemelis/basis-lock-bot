@@ -2326,3 +2326,5 @@ HOLD: drzime do expirace, roll neprosel hurdle
 Ucet: 10,272.04 USD (nasazeno 5,130, rezerva 5,143) | spot 46,958 | T-bill 4.30 %
 HOLD: drzime do expirace, roll neprosel hurdle
 Ucet: 10,272.18 USD (nasazeno 5,130, rezerva 5,143) | spot 46,637 | T-bill 4.30 %
+HOLD: drzime do expirace, roll neprosel hurdle
+Ucet: 10,272.36 USD (nasazeno 5,130, rezerva 5,143) | spot 47,037 | T-bill 4.30 %
