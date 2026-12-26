@@ -2374,3 +2374,5 @@ ENTER BTC_20270129.CME: notional 5,163 USD, lock 1.52 % za 34 dni (16.32 % rocne
 Ucet: 10,326.25 USD (nasazeno 5,163, rezerva 5,163) | spot 48,944 | T-bill 4.30 %
 HOLD: zisk uzamcen pri vstupu, drzime
 Ucet: 10,326.43 USD (nasazeno 5,163, rezerva 5,163) | spot 49,317 | T-bill 4.30 %
+HOLD: zisk uzamcen pri vstupu, drzime
+Ucet: 10,326.56 USD (nasazeno 5,163, rezerva 5,163) | spot 49,584 | T-bill 4.30 %
