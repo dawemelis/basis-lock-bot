@@ -2370,3 +2370,5 @@ CASH: zadny kontrakt nad hurdle -> jsme T-bill portfolio
 Ucet: 10,325.74 USD (nasazeno 0, rezerva 10,326) | spot 49,457 | T-bill 4.30 %
 CASH: zadny kontrakt nad hurdle -> jsme T-bill portfolio
 Ucet: 10,325.95 USD (nasazeno 0, rezerva 10,326) | spot 49,864 | T-bill 4.30 %
+ENTER BTC_20270129.CME: notional 5,163 USD, lock 1.52 % za 34 dni (16.32 % rocne, hurdle 6.30 %)
+Ucet: 10,326.25 USD (nasazeno 5,163, rezerva 5,163) | spot 48,944 | T-bill 4.30 %
